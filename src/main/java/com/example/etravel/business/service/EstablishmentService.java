@@ -12,5 +12,5 @@ public interface EstablishmentService {
     List<EstablishmentResponseDto> getEstablishmentsByCity(Long cityId);
 
     // Sadecə Otelləri, və ya sadəcə Restoranları gətirmək üçün
-    List<EstablishmentResponseDto> getEstablishmentsByCityAndType(Long cityId, EstablishmentType type);
+    List<EstablishmentResponseDto> getEstablishmentsByCityAndCategory(Long cityId, EstablishmentType category);
 }

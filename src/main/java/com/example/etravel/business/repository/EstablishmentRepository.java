@@ -15,5 +15,5 @@ public interface EstablishmentRepository extends JpaRepository<Establishment,Lon
 
     List<Establishment> findByOwnerId(Long ownerId);
 
-    List<Establishment> findByCityIdAndType(Long cityId, EstablishmentType type);
+    List<Establishment> findByCityIdAndCategory (Long cityId, EstablishmentType category);
 }

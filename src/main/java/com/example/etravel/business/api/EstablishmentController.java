@@ -29,9 +29,9 @@ public class EstablishmentController {
     }
 
     @GetMapping("/cities/{cityId}/establishments/filter")
-    public ResponseEntity<List<EstablishmentResponseDto>> getEstablishmentsByType(
+    public ResponseEntity<List<EstablishmentResponseDto>> getEstablishmentsByCategory(
             @PathVariable Long cityId,
-            @RequestParam EstablishmentType type) {
-        return ResponseEntity.ok(establishmentService.getEstablishmentsByCityAndType(cityId, type));
+            @RequestParam EstablishmentType category) { // "type" → "category" dəyişdirildi
+        return ResponseEntity.ok(establishmentService.getEstablishmentsByCityAndCategory(cityId, category));
     }
 }

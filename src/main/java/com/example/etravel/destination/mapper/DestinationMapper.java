@@ -18,6 +18,7 @@ public interface DestinationMapper {
     Country toCountryEntity(CountryDto countryDto);
 
     @Mapping(source = "country.name", target = "countryName")
+    @Mapping(source = "dominantLanguage", target = "dominantLanguage")
     CityResponseDto toCityDto(City city);
     City  toCityEntity(CityRequestDto dto);
 

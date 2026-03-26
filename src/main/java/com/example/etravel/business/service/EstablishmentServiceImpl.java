@@ -48,8 +48,8 @@ public class EstablishmentServiceImpl implements EstablishmentService {
     }
 
     @Override
-    public List<EstablishmentResponseDto> getEstablishmentsByCityAndType(Long cityId, EstablishmentType type) {
-        return establishmentRepository.findByCityIdAndType(cityId, type).stream()
+    public List<EstablishmentResponseDto> getEstablishmentsByCityAndCategory(Long cityId, EstablishmentType category) {
+        return establishmentRepository.findByCityIdAndCategory(cityId, category).stream()
                 .map(businessMapper::toEstablishmentDto)
                 .collect(Collectors.toList());
     }

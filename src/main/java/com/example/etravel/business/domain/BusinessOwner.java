@@ -2,6 +2,7 @@ package com.example.etravel.business.domain;
 
 import jakarta.persistence.*;
 import lombok.AccessLevel;
+import lombok.Data;
 import lombok.experimental.FieldDefaults;
 
 import java.util.List;
@@ -9,6 +10,7 @@ import java.util.List;
 @Entity
 @Table(name = "business_owners")
 @FieldDefaults(level = AccessLevel.PRIVATE)
+@Data
 public class BusinessOwner {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

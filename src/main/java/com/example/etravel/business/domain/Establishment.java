@@ -16,8 +16,6 @@ public class Establishment {
     @Enumerated(EnumType.STRING)
     private EstablishmentType category;
 
-    private Double commissionRate;
-
     @ManyToOne
     private City city;
 

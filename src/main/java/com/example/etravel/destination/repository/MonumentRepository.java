@@ -10,5 +10,5 @@ import java.util.List;
 public interface MonumentRepository extends JpaRepository<Monument, Long> {
 
     List<Monument> findByCityId (Long cityId);
-    List<Monument> findByCityIdAndType(int cityId, MonumentType type);
+    List<Monument> findByCityIdAndType(Long cityId, MonumentType type);
 }
