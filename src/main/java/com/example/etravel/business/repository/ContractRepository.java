@@ -8,7 +8,7 @@ import java.util.List;
 import java.util.Optional;
 
 @Repository
-public interface ContractRepository extends JpaRepository<Contract,Long> {
+public interface  ContractRepository extends JpaRepository<Contract,Long> {
 
     Optional<Contract> findByEstablishmentIdAndIsActiveTrue(Long establishmentId);
 

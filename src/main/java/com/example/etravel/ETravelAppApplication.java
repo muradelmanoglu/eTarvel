@@ -8,7 +8,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class ETravelAppApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(ETravelAppApplication.class, args);
-    }
 
-}
+            SpringApplication.run(ETravelAppApplication.class, args);
+        }
+    }

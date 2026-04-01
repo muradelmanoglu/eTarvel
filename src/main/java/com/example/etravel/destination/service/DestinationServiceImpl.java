@@ -68,4 +68,20 @@ public class DestinationServiceImpl implements DestinationService {
                 .map(destinationMapper::toMonumentDto)
                 .collect(Collectors.toList());
     }
+
+    @Override
+    public List<CountryDto> getAllCountries() {
+        return countryRepository.findAll()
+                .stream()
+                .map(destinationMapper::toCountryDto)
+                .toList();
+    }
+
+    @Override
+    public MonumentDto getMonumentById(Long id) {
+        Monument monument = monumentRepository.findById(id)
+                .orElseThrow(() -> new RuntimeException("Abidə tapılmadı!"));
+        return destinationMapper.toMonumentDto(monument);
+    }
+
 }

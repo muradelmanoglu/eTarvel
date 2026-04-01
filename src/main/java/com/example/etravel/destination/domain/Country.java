@@ -21,8 +21,15 @@ public class Country {
     @Column(nullable = false, unique = true)
             String name;
 
+    @Column(name = "iso_code")
     private String isoCode;
 
     @OneToMany(mappedBy = "country", cascade = CascadeType.ALL)
     private List<City> cities;
+
+    @Column(name = "dominant_languages")
+    private String dominantLanguages;
+
+    @Column(name = "currency_code")
+    private String currencyCode;
 }

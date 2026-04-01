@@ -5,4 +5,7 @@ public record MonumentDto(
         String name,
         String history,
         String type,
-        String cityName) {}
+        String cityName,
+        String imageUrl,
+        Double latitude,
+        Double longitude) {}

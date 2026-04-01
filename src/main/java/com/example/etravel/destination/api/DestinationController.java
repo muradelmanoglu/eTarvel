@@ -21,6 +21,11 @@ public class DestinationController {
         return new ResponseEntity<>(destinationService.createCountry(countryDto), HttpStatus.CREATED);
     }
 
+    @GetMapping("/countries")
+    public ResponseEntity<List<CountryDto>> getAllCountries() {
+        return ResponseEntity.ok(destinationService.getAllCountries());
+    }
+
     @PostMapping("/countries/{countryId}/cities")
     public ResponseEntity<CityResponseDto> createCity(@PathVariable Long countryId, @RequestBody CityRequestDto cityDto) {
         return new ResponseEntity<>(destinationService.createCity(countryId, cityDto), HttpStatus.CREATED);
@@ -39,5 +44,10 @@ public class DestinationController {
     @GetMapping("/cities/{cityId}/monuments")
     public ResponseEntity<List<MonumentDto>> getMonumentsByCity(@PathVariable Long cityId) {
         return ResponseEntity.ok(destinationService.getMonumentsByCity(cityId));
+    }
+
+    @GetMapping("/monuments/{id}")
+    public ResponseEntity<MonumentDto> getMonumentById(@PathVariable Long id) {
+        return ResponseEntity.ok(destinationService.getMonumentById(id));
     }
 }

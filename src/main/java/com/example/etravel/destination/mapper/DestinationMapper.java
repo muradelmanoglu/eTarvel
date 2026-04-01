@@ -14,16 +14,22 @@ import org.mapstruct.Mapping;
 @Mapper(componentModel = "spring")
 public interface DestinationMapper {
 
+    @Mapping(source = "isoCode", target = "isoCode")
+    @Mapping(source = "currencyCode", target = "currencyCode")
+    @Mapping(source = "dominantLanguages", target = "dominantLanguages")
     CountryDto toCountryDto(Country country);
+
     Country toCountryEntity(CountryDto countryDto);
 
     @Mapping(source = "country.name", target = "countryName")
     @Mapping(source = "dominantLanguage", target = "dominantLanguage")
     CityResponseDto toCityDto(City city);
-    City  toCityEntity(CityRequestDto dto);
+
+    City toCityEntity(CityRequestDto dto);
 
     @Mapping(source = "city.name", target = "cityName")
     MonumentDto toMonumentDto(Monument monument);
-    Monument toMonumentEntity(MonumentDto dto);
 
+
+    Monument toMonumentEntity(MonumentDto monumentDto);
 }

@@ -19,4 +19,7 @@ public interface DestinationService {
     List<CityResponseDto> getCitiesByCountry(Long countryId);
     List<MonumentDto> getMonumentsByCity(Long cityId);
 
+    List<CountryDto> getAllCountries();
+
+    MonumentDto getMonumentById(Long id);
 }

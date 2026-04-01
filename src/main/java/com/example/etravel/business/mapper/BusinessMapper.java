@@ -12,5 +12,8 @@ public interface BusinessMapper {
     @Mapping(source = "city.name", target = "cityName")
     EstablishmentResponseDto toEstablishmentDto(Establishment establishment);
 
+    @Mapping(target = "id", ignore = true)
+    @Mapping(target = "city", ignore = true)
+    @Mapping(target = "owner", ignore = true)
     Establishment toEstablishmentEntity(EstablishmentRequestDto dto);
 }

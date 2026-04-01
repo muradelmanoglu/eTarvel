@@ -20,4 +20,8 @@ public class Monument {
     @ManyToOne
     private City city;
 
+    private String imageUrl;
+    private Double latitude;
+    private Double longitude;
+
 }

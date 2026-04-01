@@ -6,5 +6,9 @@ public record EstablishmentRequestDto(
         String name,
         String description,
         EstablishmentType type,
-        Long cityId
+        String cityName,
+        String imageUrl,
+        Double latitude,
+        Double longitude,
+        Double pricePerDay
 ) {}

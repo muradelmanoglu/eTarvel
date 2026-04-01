@@ -1,5 +1,6 @@
 package com.example.etravel.business.domain;
 
+import com.example.etravel.auth.domain.User;
 import jakarta.persistence.*;
 import lombok.AccessLevel;
 import lombok.Data;
@@ -15,6 +16,10 @@ public class BusinessOwner {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     Long id;
+
+    @OneToOne
+    @JoinColumn(name = "user_id")
+    User user;
 
     String companyName;
     String taxNumber;
